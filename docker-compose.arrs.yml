@@ -43,7 +43,7 @@ services:
 
 
   radarr:
-    image: linuxserver/radarr:develop@sha256:5e32c7d9ceaaac3b373dd2d3e7a2559ec908d45dc24589363d404e79d38dee01
+    image: linuxserver/radarr:develop@sha256:bcc17c8298fa5ee98407a9ac65af40bdf434417f04081c85ebfa7a71cb7aaaca
     container_name: radarr
     networks:
       - homelab
