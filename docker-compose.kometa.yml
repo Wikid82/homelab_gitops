@@ -17,7 +17,7 @@ services:
 
 
   kometa:
-    image: kometateam/kometa:latest@sha256:4e45d12ca8cb21b5a47a25917542dbb305fc0c76a366bc692ae9490da35d168d
+    image: kometateam/kometa:nightly@sha256:3af473376e07830ecf32b4d8b3fc033c40c74de24febc1993404c2cdc0b37053
     container_name: kometa
     mem_limit: 1g
     cpus: "0.5"
