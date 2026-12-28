@@ -128,7 +128,7 @@ services:
 
   tubesync:
     container_name: tubesync
-    image: ghcr.io/meeb/tubesync:latest@sha256:b460fa5572acbb4e85263dbf3dd9bc0b99bdb301a4911a9c206aeb0f30ea3d11
+    image: ghcr.io/meeb/tubesync:latest@sha256:c5acfba2a29e4c4276fcc0357e129d5fbc42c3bf67a79ab4126dad873a9dc6b0
     networks:
       - homelab
     restart: unless-stopped
