@@ -1,7 +1,7 @@
 services:
   nzbget:
       container_name: nzbget
-      image: nzbgetcom/nzbget:testing@sha256:18d3a1a8c5131956a2e6e71ca7eb5b76831d0976b3b013c7f5b4d6bdc218008e
+      image: nzbgetcom/nzbget:testing@sha256:ebf404bcdda65421e6cc21957f8515bb3282cb4b7072e4c783a9620ea28ab381
       networks:
         - homelab
       restart: unless-stopped
