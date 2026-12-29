@@ -1,6 +1,6 @@
 services:
   fileflows:
-    image: revenz/fileflows:latest@sha256:13f9515294807a7c5bb715ed5dc83040086d97ab9952b0ee04996e9864526d55
+    image: revenz/fileflows:latest@sha256:cd4b2126f0467091bfea64523833ccab097bffd1678b998d516a505332847530
     container_name: fileflows
     mem_limit: 2g
     cpus: "1.0"
