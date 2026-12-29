@@ -49,24 +49,24 @@
         {
             "label": "Docker Compose Pull",
             "type": "shell",
-            "command": "docker compose -f docker-compose.orthrus.yml pull",
+            "command": "docker compose -f docker-compose.orthrus.yml pull && docker compose -f docker-compose.nextcloud.yml pull",
             "options": {
                 "cwd": "${workspaceFolder}"
             },
             "group": "build",
             "problemMatcher": [],
-            "detail": "Pulls the latest images for Orthrus."
+            "detail": "Pulls the latest images for Orthrus and the Nextcloud AIO mastercontainer."
         },
         {
             "label": "Docker Compose Up",
             "type": "shell",
-            "command": "docker compose -f docker-compose.orthrus.yml up -d --remove-orphans",
+            "command": "docker compose -f docker-compose.orthrus.yml up -d --remove-orphans && docker compose -f docker-compose.nextcloud.yml up -d",
             "options": {
                 "cwd": "${workspaceFolder}"
             },
             "group": "build",
             "problemMatcher": [],
-            "detail": "Starts the Orthrus service in detached mode."
+            "detail": "Starts Orthrus and the Nextcloud AIO mastercontainer in detached mode, recreating them if the image or config changed."
         },
         {
             "label": "Docker Compose Up & Build",

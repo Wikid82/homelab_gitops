@@ -2,6 +2,8 @@ services:
   nzbget:
       container_name: nzbget
       image: nzbgetcom/nzbget:testing@sha256:ebf404bcdda65421e6cc21957f8515bb3282cb4b7072e4c783a9620ea28ab381
+      labels:
+        dockhand.update: "false"
       networks:
         - homelab
       restart: unless-stopped

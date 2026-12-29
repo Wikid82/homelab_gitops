@@ -3,6 +3,8 @@ services:
   plex:
     image: plexinc/pms-docker:plexpass@sha256:1d1106040f427d3f96d54cd09434bc67f00fa193e74f317f992482ba19ae8ee9
     container_name: plex
+    labels:
+      dockhand.update: "false"
     network_mode: host
     restart: unless-stopped
 #    ports:
@@ -27,6 +29,8 @@ services:
   tunarr:
     image: chrisbenincasa/tunarr:latest@sha256:d6e1db1ca5c560d30c76539acd5a39da75f40ebb5729c23fd9a53deab25af8bf
     container_name: tunarr
+    labels:
+      dockhand.update: "false"
     network_mode: host
     restart: unless-stopped
 #    ports:
@@ -47,6 +51,8 @@ services:
   tidb-plex-sync:
     image: ghcr.io/theintrodb/plex-sync:latest@sha256:e380b69af475d10bdafe3c776a5efa4856f10a27ee87f3d95d8c628cba87c9be
     container_name: tidb-plex-sync
+    labels:
+      dockhand.update: "false"
     # Plex runs with network_mode: host, so share the host network to reach it.
     network_mode: host
     user: "${PUID:-1000}:${PGID:-984}"

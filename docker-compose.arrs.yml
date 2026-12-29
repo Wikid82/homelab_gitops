@@ -2,6 +2,8 @@ services:
   bazarr:
     image: linuxserver/bazarr:development@sha256:e76cfb037bd1810ea8b8524d6be9519ee396c8aa1b93e114fc6372e5ca8ffb6e
     container_name: bazarr
+    labels:
+      dockhand.update: "false"
 #    mem_limit: 1g
 #    cpus: "0.5"
     networks:
@@ -45,6 +47,8 @@ services:
   radarr:
     image: linuxserver/radarr:develop@sha256:bcc17c8298fa5ee98407a9ac65af40bdf434417f04081c85ebfa7a71cb7aaaca
     container_name: radarr
+    labels:
+      dockhand.update: "false"
     networks:
       - homelab
     ports:
@@ -86,6 +90,8 @@ services:
   sonarr:
     image: linuxserver/sonarr:develop@sha256:32c580d56da3fd982399f559d265301c72829fabddddf43e9403ae13a72772c1
     container_name: sonarr
+    labels:
+      dockhand.update: "false"
     networks:
       - homelab
     ports:
@@ -129,6 +135,8 @@ services:
   tubesync:
     container_name: tubesync
     image: ghcr.io/meeb/tubesync:latest@sha256:c5acfba2a29e4c4276fcc0357e129d5fbc42c3bf67a79ab4126dad873a9dc6b0
+    labels:
+      dockhand.update: "false"
     networks:
       - homelab
     restart: unless-stopped
@@ -174,6 +182,8 @@ services:
   maintainerr:
     image: ghcr.io/maintainerr/maintainerr:latest@sha256:ed961c3beeaffe85a5863f18deee58a73ab9877041f6724770aca10efe054b56
     container_name: maintainerr
+    labels:
+      dockhand.update: "false"
     networks:
       - homelab
     restart: unless-stopped

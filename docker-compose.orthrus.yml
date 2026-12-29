@@ -5,6 +5,8 @@ services:
     image: styxworks/orthrus:dev
     restart: unless-stopped
     container_name: orthrus-dev
+    labels:
+      dockhand.update: "false"
 #    profiles: ["orthrus"]
     environment:
       - PUID=${PUID:-1000}
