@@ -88,7 +88,7 @@ services:
             rate: "15mb"
 
   sonarr:
-    image: linuxserver/sonarr:develop@sha256:32c580d56da3fd982399f559d265301c72829fabddddf43e9403ae13a72772c1
+    image: linuxserver/sonarr:develop@sha256:39e8bbe95d7448307929ebcaec74e3d6f507968c054acb5433a8bb61f8b89801
     container_name: sonarr
     labels:
       dockhand.update: "false"
