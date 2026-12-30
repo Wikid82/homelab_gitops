@@ -28,7 +28,7 @@ services:
       - /home/jeremy/Server/Mounts:/media
       - /home/jeremy/Server/Docker/fileflows/config:/config
       - /home/jeremy/Server/Docker/fileflows/common:/app/common
-      - /home/jeremy/Server/Downloads/TubeSync:/TubeSync
+      - /home/jeremy/Server/Mounts/Media2/Downloads/TubeSync:/TubeSync
       - /home/jeremy/Server/Docker/kometa/config/kometa_files/images:/kometa_files_images
     restart: unless-stopped
     devices:

@@ -19,11 +19,11 @@ services:
         - 6791:6791
       volumes:
         - /home/jeremy/Server/Docker/nzbget:/config
-        - /home/jeremy/Server/Downloads:/downloads
-        - /home/jeremy/Server/Downloads/Complete/:/finished
-        - /home/jeremy/Server/Downloads/Complete/Movies:/finished/Movies
-        - /home/jeremy/Server/Downloads/Complete/Series:/finished/Shows
-        - /home/jeremy/Server/Downloads/intermediate:/intermediate
+        - /home/jeremy/Server/Mounts/Media2/Downloads:/downloads
+        - /home/jeremy/Server/Mounts/Media2/Downloads/Complete/:/finished
+        - /home/jeremy/Server/Mounts/Media2/Downloads/Complete/Movies:/finished/Movies
+        - /home/jeremy/Server/Mounts/Media2/Downloads/Complete/Series:/finished/Shows
+        - /home/jeremy/Server/Mounts/Media2/Downloads/intermediate:/intermediate
       environment:
         PUID: ${PUID:-1000}
         PGID: ${PGID:-984}

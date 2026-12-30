@@ -43,7 +43,7 @@ services:
       TZ: ${TZ:-America/New_York}
     volumes:
       - /home/jeremy/Server/Docker/radarr:/config
-      - /home/jeremy/Server/Downloads/Complete/Movies:/finished/Movies
+      - /home/jeremy/Server/Mounts/Media2/Downloads/Complete/Movies:/finished/Movies
       - /home/jeremy/Server/Mounts:/media
     restart: unless-stopped
     blkio_config:                # root SSD (sda) only: keeps the desktop and swap responsive
@@ -70,7 +70,7 @@ services:
       TZ: ${TZ:-America/New_York}
     volumes:
       - /home/jeremy/Server/Docker/sonarr:/config
-      - /home/jeremy/Server/Downloads/Complete/Series:/finished/Shows
+      - /home/jeremy/Server/Mounts/Media2/Downloads/Complete/Series:/finished/Shows
       - /home/jeremy/Server/Mounts:/media
     restart: unless-stopped
     blkio_config:                # root SSD (sda) only: keeps the desktop and swap responsive
@@ -96,7 +96,7 @@ services:
       - 4848:4848
     volumes:
       - /home/jeremy/Server/Docker/tubesync:/config
-      - /home/jeremy/Server/Downloads/TubeSync:/downloads
+      - /home/jeremy/Server/Mounts/Media2/Downloads/TubeSync:/downloads
     environment:
       PUID: ${PUID:-1000}
       PGID: ${PGID:-984}
