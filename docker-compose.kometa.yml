@@ -19,7 +19,7 @@ services:
 
 
   kometa:
-    image: kometateam/kometa:nightly@sha256:dd855a6dcb46fab9b12121f2a951c4c03b40c57705b12339e8fccf66069fe095
+    image: kometateam/kometa:nightly@sha256:9fc77e8131b453a5e63d6e3a01a60fdf057f10022b7bdae2a93c5e79f00eb879
     container_name: kometa
     labels:
       dockhand.update: "false"
