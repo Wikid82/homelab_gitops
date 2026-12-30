@@ -1,6 +1,6 @@
 services:
   bazarr:
-    image: linuxserver/bazarr:development@sha256:e76cfb037bd1810ea8b8524d6be9519ee396c8aa1b93e114fc6372e5ca8ffb6e
+    image: linuxserver/bazarr:development@sha256:667b96fb066eaeb918f7f0cdb612dc6dd633b8a305f2433a8aa0100b0c97ffea
     container_name: bazarr
     labels:
       dockhand.update: "false"
