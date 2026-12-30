@@ -18,30 +18,7 @@ services:
     volumes:
       - /home/jeremy/Server/Docker/bazarr:/config
       - /home/jeremy/Server/Mounts:/media
-    blkio_config:
-        weight: 50             # default is 500; requires BFQ scheduler on cgroup v2
-        device_read_bps:
-          - path: /dev/disk/by-id/wwn-0x500a0751e99215aa   # root SSD (sda) - protect OS/Nextcloud while FileFlows reads/writes media
-            rate: "15mb"
-          - path: /dev/disk/by-id/wwn-0x5001b444a65389ae   # Downloads/FFTemp SSD (sdb) - FFTemp lives here
-            rate: "15mb"
-          - path: /dev/disk/by-id/wwn-0x50014ee2bcd948f2   # Media1 (sdc, USB TDAS)
-            rate: "15mb"
-          - path: /dev/disk/by-id/wwn-0x5000c500d431ee38   # Media3 (sdd, USB TDAS)
-            rate: "15mb"
-          - path: /dev/disk/by-id/wwn-0x5000c500f756c8f9   # Media2 (sde, USB TDAS)
-            rate: "15mb"
-        device_write_bps:
-          - path: /dev/disk/by-id/wwn-0x500a0751e99215aa   # root SSD (sda) - protect OS/Nextcloud while FileFlows reads/writes media
-            rate: "15mb"
-          - path: /dev/disk/by-id/wwn-0x5001b444a65389ae   # Downloads/FFTemp SSD (sdb) - FFTemp lives here
-            rate: "15mb"
-          - path: /dev/disk/by-id/wwn-0x50014ee2bcd948f2   # Media1 (sdc, USB TDAS)
-            rate: "15mb"
-          - path: /dev/disk/by-id/wwn-0x5000c500d431ee38   # Media3 (sdd, USB TDAS)
-            rate: "15mb"
-          - path: /dev/disk/by-id/wwn-0x5000c500f756c8f9   # Media2 (sde, USB TDAS)
-            rate: "15mb"
+
 
 
   radarr:
@@ -62,30 +39,7 @@ services:
       - /home/jeremy/Server/Downloads/Complete/Movies:/finished/Movies
       - /home/jeremy/Server/Mounts:/media
     restart: unless-stopped
-    blkio_config:
-        weight: 50             # default is 500; requires BFQ scheduler on cgroup v2
-        device_read_bps:
-          - path: /dev/disk/by-id/wwn-0x500a0751e99215aa   # root SSD (sda) - protect OS/Nextcloud while FileFlows reads/writes media
-            rate: "15mb"
-          - path: /dev/disk/by-id/wwn-0x5001b444a65389ae   # Downloads/FFTemp SSD (sdb) - FFTemp lives here
-            rate: "15mb"
-          - path: /dev/disk/by-id/wwn-0x50014ee2bcd948f2   # Media1 (sdc, USB TDAS)
-            rate: "15mb"
-          - path: /dev/disk/by-id/wwn-0x5000c500d431ee38   # Media3 (sdd, USB TDAS)
-            rate: "15mb"
-          - path: /dev/disk/by-id/wwn-0x5000c500f756c8f9   # Media2 (sde, USB TDAS)
-            rate: "15mb"
-        device_write_bps:
-          - path: /dev/disk/by-id/wwn-0x500a0751e99215aa   # root SSD (sda) - protect OS/Nextcloud while FileFlows reads/writes media
-            rate: "15mb"
-          - path: /dev/disk/by-id/wwn-0x5001b444a65389ae   # Downloads/FFTemp SSD (sdb) - FFTemp lives here
-            rate: "15mb"
-          - path: /dev/disk/by-id/wwn-0x50014ee2bcd948f2   # Media1 (sdc, USB TDAS)
-            rate: "15mb"
-          - path: /dev/disk/by-id/wwn-0x5000c500d431ee38   # Media3 (sdd, USB TDAS)
-            rate: "15mb"
-          - path: /dev/disk/by-id/wwn-0x5000c500f756c8f9   # Media2 (sde, USB TDAS)
-            rate: "15mb"
+
 
   sonarr:
     image: linuxserver/sonarr:develop@sha256:39e8bbe95d7448307929ebcaec74e3d6f507968c054acb5433a8bb61f8b89801
@@ -105,30 +59,7 @@ services:
       - /home/jeremy/Server/Downloads/Complete/Series:/finished/Shows
       - /home/jeremy/Server/Mounts:/media
     restart: unless-stopped
-    blkio_config:
-        weight: 50             # default is 500; requires BFQ scheduler on cgroup v2
-        device_read_bps:
-          - path: /dev/disk/by-id/wwn-0x500a0751e99215aa   # root SSD (sda) - protect OS/Nextcloud while FileFlows reads/writes media
-            rate: "15mb"
-          - path: /dev/disk/by-id/wwn-0x5001b444a65389ae   # Downloads/FFTemp SSD (sdb) - FFTemp lives here
-            rate: "15mb"
-          - path: /dev/disk/by-id/wwn-0x50014ee2bcd948f2   # Media1 (sdc, USB TDAS)
-            rate: "15mb"
-          - path: /dev/disk/by-id/wwn-0x5000c500d431ee38   # Media3 (sdd, USB TDAS)
-            rate: "15mb"
-          - path: /dev/disk/by-id/wwn-0x5000c500f756c8f9   # Media2 (sde, USB TDAS)
-            rate: "15mb"
-        device_write_bps:
-          - path: /dev/disk/by-id/wwn-0x500a0751e99215aa   # root SSD (sda) - protect OS/Nextcloud while FileFlows reads/writes media
-            rate: "15mb"
-          - path: /dev/disk/by-id/wwn-0x5001b444a65389ae   # Downloads/FFTemp SSD (sdb) - FFTemp lives here
-            rate: "15mb"
-          - path: /dev/disk/by-id/wwn-0x50014ee2bcd948f2   # Media1 (sdc, USB TDAS)
-            rate: "15mb"
-          - path: /dev/disk/by-id/wwn-0x5000c500d431ee38   # Media3 (sdd, USB TDAS)
-            rate: "15mb"
-          - path: /dev/disk/by-id/wwn-0x5000c500f756c8f9   # Media2 (sde, USB TDAS)
-            rate: "15mb"
+
 
 
 
@@ -194,30 +125,7 @@ services:
       TZ: ${TZ:-America/New_York}
     volumes:
       - /home/jeremy/Server/Docker/maintainerr:/opt/data
-      - /home/jeremy/Server/Mounts:/media    # only for leftover-folder cleanup; same path Radarr/Sonarr see
-   # blkio_config:
-   #     device_read_bps:
-   #       - path: /dev/disk/by-id/wwn-0x500a0751e99215aa   # root SSD (sda) - protect OS/Nextcloud while FileFlows reads/writes media
-   #         rate: "15mb"
-   #       - path: /dev/disk/by-id/wwn-0x5001b444a65389ae   # Downloads/FFTemp SSD (sdb) - FFTemp lives here
-   #         rate: "15mb"
-  #        - path: /dev/disk/by-id/wwn-0x50014ee2bcd948f2   # Media1 (sdc, USB TDAS)
-  #          rate: "15mb"
-  #        - path: /dev/disk/by-id/wwn-0x5000c500d431ee38   # Media3 (sdd, USB TDAS)
-  #          rate: "15mb"
-  #        - path: /dev/disk/by-id/wwn-0x5000c500f756c8f9   # Media2 (sde, USB TDAS)
-  #          rate: "15mb"
-  #      device_write_bps:
-  #        - path: /dev/disk/by-id/wwn-0x500a0751e99215aa   # root SSD (sda) - protect OS/Nextcloud while FileFlows reads/writes media
-  #          rate: "15mb"
-  #        - path: /dev/disk/by-id/wwn-0x5001b444a65389ae   # Downloads/FFTemp SSD (sdb) - FFTemp lives here
- #           rate: "15mb"
- #         - path: /dev/disk/by-id/wwn-0x50014ee2bcd948f2   # Media1 (sdc, USB TDAS)
-#            rate: "15mb"
-#          - path: /dev/disk/by-id/wwn-0x5000c500d431ee38   # Media3 (sdd, USB TDAS)
-#            rate: "15mb"
-#          - path: /dev/disk/by-id/wwn-0x5000c500f756c8f9   # Media2 (sde, USB TDAS)
-#            rate: "15mb"
+
 
 
 #  crowbarr:
