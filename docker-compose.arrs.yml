@@ -9,6 +9,13 @@ services:
     networks:
       - homelab
     restart: unless-stopped
+    blkio_config:                # root SSD (sda) only: keeps the desktop and swap responsive
+      device_read_bps:
+        - path: /dev/disk/by-id/wwn-0x500a0751e99215aa
+          rate: "50mb"
+      device_write_bps:
+        - path: /dev/disk/by-id/wwn-0x500a0751e99215aa
+          rate: "50mb"
     ports:
       - 6767:6767
     environment:
@@ -39,6 +46,13 @@ services:
       - /home/jeremy/Server/Downloads/Complete/Movies:/finished/Movies
       - /home/jeremy/Server/Mounts:/media
     restart: unless-stopped
+    blkio_config:                # root SSD (sda) only: keeps the desktop and swap responsive
+      device_read_bps:
+        - path: /dev/disk/by-id/wwn-0x500a0751e99215aa
+          rate: "50mb"
+      device_write_bps:
+        - path: /dev/disk/by-id/wwn-0x500a0751e99215aa
+          rate: "50mb"
 
 
   sonarr:
@@ -59,6 +73,13 @@ services:
       - /home/jeremy/Server/Downloads/Complete/Series:/finished/Shows
       - /home/jeremy/Server/Mounts:/media
     restart: unless-stopped
+    blkio_config:                # root SSD (sda) only: keeps the desktop and swap responsive
+      device_read_bps:
+        - path: /dev/disk/by-id/wwn-0x500a0751e99215aa
+          rate: "50mb"
+      device_write_bps:
+        - path: /dev/disk/by-id/wwn-0x500a0751e99215aa
+          rate: "50mb"
 
 
 

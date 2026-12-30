@@ -7,6 +7,13 @@ services:
       networks:
         - homelab
       restart: unless-stopped
+      blkio_config:                # root SSD (sda) only: keeps the desktop and swap responsive
+        device_read_bps:
+          - path: /dev/disk/by-id/wwn-0x500a0751e99215aa
+            rate: "50mb"
+        device_write_bps:
+          - path: /dev/disk/by-id/wwn-0x500a0751e99215aa
+            rate: "50mb"
       ports:
         - 6789:6789
         - 6791:6791
