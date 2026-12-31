@@ -86,7 +86,7 @@ services:
 
   tubesync:
     container_name: tubesync
-    image: ghcr.io/meeb/tubesync:latest@sha256:3724b1fa8dfb21a73a30091bb2ced9db3694421f63c95d25fc0d114b51381d15
+    image: ghcr.io/meeb/tubesync:latest@sha256:951d797a4888eb7f1a568f6059657615b6a42bb04e6d5606623e554aba2a7952
     labels:
       dockhand.update: "false"
     networks:
