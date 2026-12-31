@@ -1,7 +1,7 @@
 services:
   nzbget:
       container_name: nzbget
-      image: nzbgetcom/nzbget:testing@sha256:ebf404bcdda65421e6cc21957f8515bb3282cb4b7072e4c783a9620ea28ab381
+      image: nzbgetcom/nzbget:testing@sha256:c32bdfdb09382c8762e87968f7a1e2e36e8420aa4ac9a22ded96f19ab4a8ff5d
       labels:
         dockhand.update: "false"
       networks:
