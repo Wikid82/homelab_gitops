@@ -56,7 +56,7 @@ services:
 
 
   sonarr:
-    image: linuxserver/sonarr:develop@sha256:39e8bbe95d7448307929ebcaec74e3d6f507968c054acb5433a8bb61f8b89801
+    image: linuxserver/sonarr:develop@sha256:23961ca89d94ffd772088b20e8a70ac1d126527911f6133e7d151517a8d5f11c
     container_name: sonarr
     labels:
       dockhand.update: "false"
